@@ -155,7 +155,8 @@ main {
 .page-text a { text-decoration: underline; }
 
 /* Tailwind: h-auto w-full */
-.cover { width: 100%; height: auto; }
+/* display: block removes the small gap below an inline <video>, as for images */
+.cover { display: block; width: 100%; height: auto; }
 
 /* A p5 sketch's canvas (layouts/sketches/page.html). p5 makes it an inline element,
    like a word in a sentence; as a block, margin auto centres it when it's narrower than the column. */
@@ -235,6 +236,15 @@ main {
   margin-bottom: 8px;
 }
 .exhibition-year { flex: none; width: 3em; font-weight: 400; }
+
+/* Each education item is a row: a fixed-width year column, then the details.
+   flex: none on the year stops it from shrinking; the details take the rest of the row. */
+.education li {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 8px;
+}
+.education-year { flex: none; width: 3em; font-weight: 400; }
 
 /* ---------- Footer ---------- */
 

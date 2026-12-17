@@ -5,14 +5,15 @@
   Each work is a "page bundle": a folder holding index.md plus its images.
   Those images are the page's .Resources, which we can look up by name.
   - thumb.*  : a hand-cropped thumbnail (optional)
-  - cover.*  : the main image; if there's no thumb, Hugo crops one from this
+  - cover.*  : the main image; if there's no thumb, Hugo crops one from this.
+               If the cover is a video, Hugo can't crop it, so add a thumb.* by hand.
 */ -}}
 {{ $thumb := .Resources.GetMatch "thumb.*" }}
 {{ if not $thumb }}
-  {{ with .Resources.GetMatch "cover.*" }}
+  {{ with .Resources.GetMatch "cover.*" }}{{ if eq .MediaType.MainType "image" }}
     {{/* Fill crops to exactly this size. Tiles are shown at up to ~315px, so 640px stays sharp on high-res screens. */}}
     {{ $thumb = .Fill "640x640" }}
-  {{ end }}
+  {{ end }}{{ end }}
 {{ end }}
 <li>
   <a href="{{ .RelPermalink }}">

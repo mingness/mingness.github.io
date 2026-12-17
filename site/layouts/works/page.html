@@ -8,8 +8,14 @@
   <p><a href="{{ "/" | relURL }}">&larr; All works</a></p>
   <h2>{{ .Title }}</h2>
 
+  {{/* The cover can be an image or a video (e.g. cover.mp4). .MediaType.MainType is "image" or "video".
+       Browsers only autoplay muted video; playsinline stops iPhones going full screen. */}}
   {{ with .Resources.GetMatch "cover.*" }}
-    <img class="cover" src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="{{ $.Title }}">
+    {{ if eq .MediaType.MainType "video" }}
+      <video class="cover" src="{{ .RelPermalink }}" autoplay muted loop playsinline aria-label="{{ $.Title }}"></video>
+    {{ else }}
+      <img class="cover" src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="{{ $.Title }}">
+    {{ end }}
   {{ end }}
 
   <div class="page-text">

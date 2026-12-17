@@ -45,5 +45,23 @@
       </ul>
     </section>
   {{ end }}
+
+
+  {{ with .Params.education }}
+    <section>
+      <h3>Education</h3>
+      <ul class="education">
+        {{ range . }}
+          <li>
+            <span class="education-year">{{ .year }}</span>
+            <span>
+              {{ .degree }}, {{ .institution }}
+            </span>
+          </li>
+        {{ end }}
+      </ul>
+    </section>
+  {{ end }}
+
 </article>
 {{ end }}
