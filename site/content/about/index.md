@@ -28,7 +28,7 @@ exhibitions:
   - year: 2023
     title: NCAD CEAD Graduate Show
     venue: National College of Art and Design, Dublin, Ireland
-    work: ncad-dvi
+    work: ncad-dvi-final
   - year: 2019
     title: "Locale #3"
     venue: "A4 Sounds, Dublin, Ireland"
