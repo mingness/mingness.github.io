@@ -16,35 +16,39 @@ exhibitions:
   - year: 2026
     title: Un-setting/Re-setting
     venue: Prachtsaal Studio, Berlin, Germany
-    work: interconnect
+    work: 2026-interconnect
   - year: 2026
     title: NCAD Graduate Show
     venue: National College of Art and Design, Dublin, Ireland
-    work: reciprocal-space
+    work: 2026-reciprocal-space
+  - year: 2024
+    title: School of Machines, Making & Make-Believe, 10 Year Anniversary Showcase
+    venue:  Kunstquartier Bethanien, Berlin, Germany
+    work: 2024-shadows-of-us
   - year: 2024
     title: The Neon Gods They Made
     venue: Prachtsaal Studio, Berlin, Germany
-    work: shadows-window
+    work: 2024-shadows-window
   - year: 2023
     title: NCAD CEAD Graduate Show
     venue: National College of Art and Design, Dublin, Ireland
-    work: ncad-dvi-final
+    work: 2023-ncad-dvi-final
   - year: 2019
     title: "Locale #3"
     venue: "A4 Sounds, Dublin, Ireland"
-    work: "taking-a-fish-for-a-walk"
+    work: "2019-taking-a-fish-for-a-walk"
   - year: 2019
     title: "C A H O O T S : A 4 \\ w / S A M P L E"
     venue: "St Luke's Crypt, Cork, Ireland"
-    work: "a-hornets-nest"
+    work: "2019-a-hornets-nest"
   - year: 2017
     title: "Local #1"
     venue: "A4 Sounds, Dublin, Ireland"
-    work: "time-in-place"
+    work: "2017-time-in-place"
   - year: 2016
     title: "Lacuna Lab: Activation"
     venue: "Spektrum, Berlin, Germany"
-    work: "alternative-soundtrack-live"
+    work: "2016-alternative-soundtrack-live"
 education:
   - year: 2026
     degree: Higher Diploma in Art
