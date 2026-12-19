@@ -11,6 +11,8 @@ gallery:
     title: Reciprocal Space, beverage cartons, tape, gesso, 280 x 180 x 90 cm.
   - src: reciprocal-space.jpg
     title: Reciprocal Space, beverage cartons, tape, gesso, 280 x 180 x 90 cm.
+  - src: return-to-nature-i-ii.jpg
+    title: Return to Nature I & II, paper, PVA glue, wood, 30 x 50 x 60 cm.
 ---
 
 Reciprocal Space consists of a three-dimensional, large-scale sculpture made from plant-milk cartons. The forms reference bodies, but in an alternate reality of smooth mathematical surfaces. The two forms interact, but in unknown abstract ways.
