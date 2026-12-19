@@ -1,5 +1,7 @@
 /*
-  Everything in static/ is copied to the site as-is, so this file is served at /css/style.css
+  Files in assets/ are processed by Hugo before being published. baseof.html runs this one through
+  "fingerprint", which adds a hash of its contents to the filename (e.g. /css/style.4f3a9c….css).
+  Editing this file changes the hash and so the address, so browsers always fetch the new version.
 
   Each rule notes the Tailwind classes it replaces, as a translation guide.
   Tailwind's spacing scale is 4px per step: p-4 = 16px, gap-5 = 20px, gap-10 = 40px.
@@ -170,6 +172,17 @@ main {
   color: #fff;
 }
 .button:hover { background: var(--color-muted); text-decoration: none; }
+
+/* "Previous" / "Next" links at the bottom of a work page: one at each side.
+   flex-wrap lets them stack on narrow screens when the titles are long. */
+.work-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 40px;
+}
+.work-nav a:last-child { margin-left: auto; text-align: right; }
 
 /* ---------- Gallery thumbnails on a work page ----------
    The popup itself is styled by static/js/photoswipe/photoswipe.css */

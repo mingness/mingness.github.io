@@ -30,5 +30,24 @@
   {{/* Only shows anything if the work's folder has a gallery/ folder */}}
   {{ partial "gallery.html" . }}
 
+  {{/* Links to the previous and next works in the home page grid: same list, same order as home.html.
+       Find this page's position, then take the ones either side of it (wrapping around at the ends). */}}
+  {{ $works := (where site.RegularPages "Section" "works").ByDate.Reverse }}
+  {{ $n := len $works }}
+  {{ $prev := $ }}
+  {{ $next := $ }}
+  {{ range $i, $p := $works }}
+    {{ if eq $p $ }}
+      {{ $prev = index $works (mod (add $i (sub $n 1)) $n) }}
+      {{ $next = index $works (mod (add $i 1) $n) }}
+    {{ end }}
+  {{ end }}
+  {{ if ne $next $ }}
+    <nav class="work-nav">
+      <a href="{{ $prev.RelPermalink }}">&larr; Previous: {{ $prev.Title }}</a>
+      <a href="{{ $next.RelPermalink }}">Next: {{ $next.Title }} &rarr;</a>
+    </nav>
+  {{ end }}
+
 </article>
 {{ end }}
